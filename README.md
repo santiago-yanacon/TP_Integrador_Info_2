@@ -15,3 +15,7 @@ Donde
 - BT_Standby: devuelve al modo Standby desde cualquier modo. 
 - BT_ : modo detectado del módulo bluetooth.
 - movimiento : movimiento detectado por el sensor.
+
+### Esquemático Proteus
+
+![Esquematico](imgFSM/esquemáticoP.png)
