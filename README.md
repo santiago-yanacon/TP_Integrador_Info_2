@@ -19,3 +19,6 @@ Donde
 ### Esquemático Proteus
 
 ![Esquematico](imgFSM/esquemáticoP.png)
+
+### Simulación del trabajo: 
+https://drive.google.com/file/d/18Q-HScfoOsZA8DURiExGndyLBuSPTCpC/view?usp=drive_link
